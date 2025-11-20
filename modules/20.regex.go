@@ -205,7 +205,7 @@ func validatePassword(p string) bool {
 //  MAIN (RUN EVERYTHING)
 // ======================================================
 
-func RegexGolang() {
+func RegxGolang() {
 
 	basicMatching()
 	charClasses()

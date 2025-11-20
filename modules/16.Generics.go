@@ -116,7 +116,7 @@ type User struct {
 
 // Constraint: all entities must have an ID field
 type Entity interface {
-	~User // means ANY type whose underlying type is User
+	// ~User // means ANY type whose underlying type is User
 }
 
 // Generic repository
@@ -141,7 +141,7 @@ func Generics() {
 	// -----------------------------------------
 	// Simple generic function
 	// -----------------------------------------
-	fmt.Println("Identity int:", Identity)
+	// fmt.Println("Identity int:", Identity)
 	fmt.Println("Identity string:", Identity[string]("Hello"))
 
 	// -----------------------------------------

@@ -109,7 +109,7 @@ func demoLiteralStruct() {
     // struct literal
     u := User{
         Name: "Ali",
-        Age:  25,
+        // Age:  25,
     }
 
     fmt.Println("struct literal:", u)

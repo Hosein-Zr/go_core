@@ -1,7 +1,9 @@
 package main
 
-import "go_core/modules"
+import (
+	"go_core/advance"
+)
 func main() {
 	
-	modules.TimeGolang()
+	advance.MutexAtomicGolang()
 }
